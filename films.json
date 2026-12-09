@@ -1,0 +1,368 @@
+{
+  "miseAJour": "2026-12-09",
+  "series": [
+    {
+      "id": "logiciel",
+      "titre": "formation au logiciel",
+      "films": [
+        {
+          "code": "01",
+          "titre": "Démarrer un secours",
+          "resume": "Créer le dossier d'un secours ou d'un exercice, choisir le mode d'utilisation, indiquer le secrétaire, corriger les informations et le délai d'alerte, puis fermer et rouvrir l'application sans rien perdre.",
+          "voix": {
+            "fichier": "01-Demarrer-un-secours-voix.mp4",
+            "taille": 14505314,
+            "duree": 382
+          },
+          "sansVoix": {
+            "fichier": "01-Demarrer-un-secours-sans-voix.mp4",
+            "taille": 11327404,
+            "duree": 374
+          }
+        },
+        {
+          "code": "02",
+          "titre": "Inscrire les sauveteurs",
+          "resume": "Récupérer la liste des sauveteurs (base nationale, export Excel, fichier CSV), ajouter un sauveteur qui n'est pas sur la liste, puis enregistrer les arrivées et les départs, avec ce qu'ils inscrivent dans la main courante et au planning.",
+          "voix": {
+            "fichier": "02-Inscrire-les-sauveteurs-voix.mp4",
+            "taille": 28458622,
+            "duree": 637
+          },
+          "sansVoix": {
+            "fichier": "02-Inscrire-les-sauveteurs-sans-voix.mp4",
+            "taille": 22458644,
+            "duree": 627
+          }
+        },
+        {
+          "code": "03",
+          "titre": "Gérer les équipes",
+          "resume": "Créer une équipe avec le numéro de son choix, ajouter un membre, scinder l'équipe, déplacer un membre, terminer la mission, et voir à chaque fois ce qui s'inscrit dans la main courante et au planning.",
+          "voix": {
+            "fichier": "03-Gerer-les-equipes-voix.mp4",
+            "taille": 57968547,
+            "duree": 1160
+          },
+          "sansVoix": {
+            "fichier": "03-Gerer-les-equipes-sans-voix.mp4",
+            "taille": 50436669,
+            "duree": 1150
+          }
+        },
+        {
+          "code": "04",
+          "titre": "Inscrire les points phones",
+          "resume": "Déclarer les points phones de la cavité (lettre, nom, type de lieu, position), les modifier ou les supprimer.",
+          "voix": {
+            "fichier": "04-Inscrire-les-points-phones-voix.mp4",
+            "taille": 20214546,
+            "duree": 459
+          },
+          "sansVoix": {
+            "fichier": "04-Inscrire-les-points-phones-sans-voix.mp4",
+            "taille": 17689862,
+            "duree": 453
+          }
+        },
+        {
+          "code": "05",
+          "titre": "Suivre la progression d'une équipe",
+          "resume": "Du départ du PC à l'entrée sous terre, les passages aux points phones, la sortie et le retour au PC, jusqu'à la fin de mission.",
+          "voix": {
+            "fichier": "05-Suivre-la-progression-d-une-equipe-voix.mp4",
+            "taille": 45074899,
+            "duree": 960
+          },
+          "sansVoix": {
+            "fichier": "05-Suivre-la-progression-d-une-equipe-sans-voix.mp4",
+            "taille": 39424604,
+            "duree": 956
+          }
+        },
+        {
+          "code": "06",
+          "titre": "Tenir la main courante",
+          "resume": "Enregistrer un événement avec toutes ses options, ajouter un événement oublié, modifier un événement, programmer un rappel, joindre un fichier, retrouver un événement.",
+          "voix": {
+            "fichier": "06-Tenir-la-main-courante-voix.mp4",
+            "taille": 29981675,
+            "duree": 680
+          },
+          "sansVoix": {
+            "fichier": "06-Tenir-la-main-courante-sans-voix.mp4",
+            "taille": 24959812,
+            "duree": 671
+          }
+        },
+        {
+          "code": "07",
+          "titre": "Le planning et les tableaux de synthèse",
+          "resume": "Lire le planning, saisir une activité à la main, le mettre à jour, puis utiliser la synthèse des affectations et le tableau de bord.",
+          "voix": {
+            "fichier": "07-Le-planning-et-les-tableaux-de-synthese-voix.mp4",
+            "taille": 34212500,
+            "duree": 719
+          },
+          "sansVoix": {
+            "fichier": "07-Le-planning-et-les-tableaux-de-synthese-sans-voix.mp4",
+            "taille": 28619484,
+            "duree": 714
+          }
+        },
+        {
+          "code": "08",
+          "titre": "Sauvegarder, faire le rapport et clôturer",
+          "resume": "Les sauvegardes automatiques, Exporter / Importer Tout, le rapport de fin de mission et la clôture du secours.",
+          "voix": {
+            "fichier": "08-Sauvegarder-faire-le-rapport-et-cloturer-voix.mp4",
+            "taille": 24127916,
+            "duree": 528
+          },
+          "sansVoix": {
+            "fichier": "08-Sauvegarder-faire-le-rapport-et-cloturer-sans-voix.mp4",
+            "taille": 18825251,
+            "duree": 522
+          }
+        },
+        {
+          "code": "09",
+          "titre": "Suivre les équipes sur la topo",
+          "resume": "Ajouter le plan et la coupe de la cavité, y placer les points phone ou en créer un par double-clic, puis voir les équipes au dernier point phone d'où elles ont appelé : couleur selon l'heure de l'appel, fenêtre de l'équipe, trajet, zoom.",
+          "voix": {
+            "fichier": "09-Suivre-les-equipes-sur-la-topo-voix.mp4",
+            "taille": 27510190,
+            "duree": 593
+          },
+          "sansVoix": {
+            "fichier": "09-Suivre-les-equipes-sur-la-topo-sans-voix.mp4",
+            "taille": 22713420,
+            "duree": 588
+          }
+        }
+      ]
+    },
+    {
+      "id": "reseau",
+      "titre": "formation au mode réseau",
+      "films": [
+        {
+          "code": "R01",
+          "titre": "Le mode réseau : connecter une tablette",
+          "resume": "Ouvrir le secours aux autres postes du réseau local : activer le mode réseau, connecter une tablette avec le code de session, lui donner le droit de saisir, changer le code, et ce qui se passe si le réseau est coupé.",
+          "voix": {
+            "fichier": "R01-Le-mode-reseau-connecter-une-tablette-voix.mp4",
+            "taille": 35950498,
+            "duree": 812
+          },
+          "sansVoix": {
+            "fichier": "R01-Le-mode-reseau-connecter-une-tablette-sans-voix.mp4",
+            "taille": 29009827,
+            "duree": 804
+          }
+        },
+        {
+          "code": "R02",
+          "titre": "Plusieurs ordinateurs et tablettes en même temps",
+          "resume": "Un PC principal, un second ordinateur et deux tablettes sur le même secours : un rôle par poste, des saisies simultanées sans doublon de numéro, des équipes créées sur deux postes, une progression suivie en direct, et les protections quand deux personnes modifient la même chose.",
+          "voix": {
+            "fichier": "R02-Plusieurs-ordinateurs-et-tablettes-en-meme-temps-voix.mp4",
+            "taille": 28982570,
+            "duree": 680
+          },
+          "sansVoix": {
+            "fichier": "R02-Plusieurs-ordinateurs-et-tablettes-en-meme-temps-sans-voix.mp4",
+            "taille": 24412372,
+            "duree": 669
+          }
+        },
+        {
+          "code": "R03",
+          "titre": "Le pare-feu, réglé automatiquement",
+          "resume": "Pourquoi le pare-feu du PC principal doit laisser passer les autres postes, comment l'application l'autorise elle-même à l'activation du mode réseau, que faire si l'autorisation disparaît, et la procédure manuelle en dernier recours.",
+          "voix": {
+            "fichier": "R03-Le-pare-feu-regle-automatiquement-voix.mp4",
+            "taille": 12411496,
+            "duree": 255
+          },
+          "sansVoix": {
+            "fichier": "R03-Le-pare-feu-regle-automatiquement-sans-voix.mp4",
+            "taille": 9622256,
+            "duree": 251
+          }
+        },
+        {
+          "code": "R04",
+          "titre": "Partager avec les partenaires",
+          "resume": "Choisir les lignes de la main courante transmises au PC pompiers (catégories, exceptions ligne par ligne), imprimer l'extrait et les topos ou les envoyer en fichier, connecter un poste partenaire avec son propre code, et partager l'onglet Topo sans les noms ni le texte des messages.",
+          "voix": {
+            "fichier": "R04-Partager-avec-les-partenaires-voix.mp4",
+            "taille": 25874843,
+            "duree": 622
+          },
+          "sansVoix": {
+            "fichier": "R04-Partager-avec-les-partenaires-sans-voix.mp4",
+            "taille": 20273737,
+            "duree": 616
+          }
+        },
+        {
+          "code": "R05",
+          "titre": "Envoyer une copie à la CRON",
+          "resume": "Préparer la copie interne pour les conseillers techniques nationaux : demande de renforts à cocher, effectifs, équipes et membres, main courante et topos ; l'enregistrer dans un fichier, voir ce que reçoit le destinataire, et l'envoyer depuis un smartphone relié au réseau du PC.",
+          "voix": {
+            "fichier": "R05-Envoyer-une-copie-a-la-CRON-voix.mp4",
+            "taille": 20692541,
+            "duree": 497
+          },
+          "sansVoix": {
+            "fichier": "R05-Envoyer-une-copie-a-la-CRON-sans-voix.mp4",
+            "taille": 17454809,
+            "duree": 493
+          }
+        }
+      ]
+    },
+    {
+      "id": "scenario",
+      "titre": "scénario de formation",
+      "films": [
+        {
+          "code": "S00",
+          "titre": "Présentation de l'exercice",
+          "resume": "L'exercice en quelques mots, ce qu'il n'est pas (une façon de gérer un secours), et les remerciements.",
+          "voix": {
+            "fichier": "S00-Presentation-de-l-exercice-voix.mp4",
+            "taille": 9882257,
+            "duree": 166
+          },
+          "sansVoix": {
+            "fichier": "S00-Presentation-de-l-exercice-sans-voix.mp4",
+            "taille": 9182951,
+            "duree": 166
+          }
+        },
+        {
+          "code": "S01",
+          "titre": "Phase 1 — Alerte et ouverture du secours",
+          "resume": "Ouvrir le dossier d'exercice, régler le poste (secrétaire, sauvegardes, plein écran), corriger les informations du secours et écrire les premières lignes de main courante.",
+          "voix": {
+            "fichier": "S01-Phase-1-Alerte-et-ouverture-du-secours-voix.mp4",
+            "taille": 20236114,
+            "duree": 465
+          },
+          "sansVoix": {
+            "fichier": "S01-Phase-1-Alerte-et-ouverture-du-secours-sans-voix.mp4",
+            "taille": 16373121,
+            "duree": 463
+          }
+        },
+        {
+          "code": "S02",
+          "titre": "Phase 2 — Arrivée des sauveteurs",
+          "resume": "Charger la liste des sauveteurs (CSV), la rechercher, la trier, la corriger, ajouter un sauveteur hors liste et enregistrer les arrivées.",
+          "voix": {
+            "fichier": "S02-Phase-2-Arrivee-des-sauveteurs-voix.mp4",
+            "taille": 32985762,
+            "duree": 674
+          },
+          "sansVoix": {
+            "fichier": "S02-Phase-2-Arrivee-des-sauveteurs-sans-voix.mp4",
+            "taille": 26813059,
+            "duree": 669
+          }
+        },
+        {
+          "code": "S03",
+          "titre": "Phase 3 — Premières équipes et points phones",
+          "resume": "Créer quatre équipes (titre, ordre de mission, lieu, chef), imprimer et exporter, puis décrire la cavité par ses points phones (dont le TPS de surface).",
+          "voix": {
+            "fichier": "S03-Phase-3-Premieres-equipes-et-points-phones-voix.mp4",
+            "taille": 26650742,
+            "duree": 616
+          },
+          "sansVoix": {
+            "fichier": "S03-Phase-3-Premieres-equipes-et-points-phones-sans-voix.mp4",
+            "taille": 22838670,
+            "duree": 614
+          }
+        },
+        {
+          "code": "S04",
+          "titre": "Phase 4 — Progression et main courante",
+          "resume": "Suivre les équipes de point phone en point phone avec le planning, et utiliser toutes les options d'une ligne : rappels, pièce jointe, correction, insertion, recherches, impression.",
+          "voix": {
+            "fichier": "S04-Phase-4-Progression-et-main-courante-voix.mp4",
+            "taille": 55904845,
+            "duree": 1095
+          },
+          "sansVoix": {
+            "fichier": "S04-Phase-4-Progression-et-main-courante-sans-voix.mp4",
+            "taille": 48187556,
+            "duree": 1086
+          }
+        },
+        {
+          "code": "S05",
+          "titre": "Phase 5 — Imprévus et mouvements d'équipes",
+          "resume": "Traiter le rappel du SAMU, scinder une équipe, ajouter et déplacer des membres, changer de chef, ajouter un point phone, sortir de la cavité, partir hors site, terminer et réactiver des missions.",
+          "voix": {
+            "fichier": "S05-Phase-5-Imprevus-et-mouvements-d-equipes-voix.mp4",
+            "taille": 69469698,
+            "duree": 1214
+          },
+          "sansVoix": {
+            "fichier": "S05-Phase-5-Imprevus-et-mouvements-d-equipes-sans-voix.mp4",
+            "taille": 63616914,
+            "duree": 1207
+          }
+        },
+        {
+          "code": "S06",
+          "titre": "Phase 6 — Mode réseau",
+          "resume": "Ouvrir le secours à une tablette, régler son rôle, saisir à plusieurs, changer le code de session et vivre une coupure du réseau.",
+          "voix": {
+            "fichier": "S06-Phase-6-Mode-reseau-voix.mp4",
+            "taille": 39296070,
+            "duree": 774
+          },
+          "sansVoix": {
+            "fichier": "S06-Phase-6-Mode-reseau-sans-voix.mp4",
+            "taille": 33460857,
+            "duree": 761
+          }
+        },
+        {
+          "code": "S07",
+          "titre": "Phase 7 — Planning, synthèse et tableaux de bord",
+          "resume": "Compléter le planning à la main (palette, repos, activité d'équipe, poignée de recopie), puis lire la synthèse, le tableau de bord et la progression des équipes.",
+          "voix": {
+            "fichier": "S07-Phase-7-Planning-synthese-et-tableaux-de-bord-voix.mp4",
+            "taille": 52220194,
+            "duree": 916
+          },
+          "sansVoix": {
+            "fichier": "S07-Phase-7-Planning-synthese-et-tableaux-de-bord-sans-voix.mp4",
+            "taille": 46752459,
+            "duree": 914
+          }
+        },
+        {
+          "code": "S08",
+          "titre": "Phase 8 — Fin de secours",
+          "resume": "Évacuer la victime, recopier une main courante papier sur un PC de base arrière et la fusionner, sauvegarder, clôturer, rouvrir et sortir le rapport de fin de mission.",
+          "voix": {
+            "fichier": "S08-Phase-8-Fin-de-secours-voix.mp4",
+            "taille": 68750704,
+            "duree": 1246
+          },
+          "sansVoix": {
+            "fichier": "S08-Phase-8-Fin-de-secours-sans-voix.mp4",
+            "taille": 62233231,
+            "duree": 1240
+          }
+        }
+      ]
+    }
+  ]
+}
