@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Films de formation — Application SSF</title>
+<meta name="description" content="Films de formation de l'application SSF de gestion des secours en spéléologie : regarder en ligne ou télécharger.">
+<style>
+  :root { --bleu: #1e3a8a; --bleu-clair: #dbeafe; --gris: #6b7280; --bord: #e5e7eb; --fond: #f3f4f6; --vert: #047857; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: #111827; background: var(--fond); line-height: 1.45; }
+  header { background: var(--bleu); color: #fff; padding: 28px 20px 22px; }
+  header .cadre, main { max-width: 1000px; margin: 0 auto; }
+  h1 { margin: 0 0 6px; font-size: 1.7rem; }
+  header p { margin: 0; opacity: .9; }
+  main { padding: 20px 16px 120px; }
+  .reglages { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; background: #fff; border: 1px solid var(--bord); border-radius: 10px; padding: 14px 16px; margin-bottom: 22px; }
+  .bascule { display: inline-flex; border: 1px solid var(--bleu); border-radius: 8px; overflow: hidden; }
+  .bascule button { border: 0; background: #fff; color: var(--bleu); padding: 8px 14px; font: inherit; cursor: pointer; }
+  .bascule button[aria-pressed="true"] { background: var(--bleu); color: #fff; font-weight: 600; }
+  .aide { color: var(--gris); font-size: .9rem; flex: 1 1 280px; }
+  h2 { font-size: 1.25rem; color: var(--bleu); margin: 30px 0 4px; }
+  .serie-entete { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; border-bottom: 2px solid var(--bleu); padding-bottom: 6px; margin-bottom: 12px; }
+  .serie-entete small { color: var(--gris); }
+  .lien { background: none; border: 0; color: var(--bleu); text-decoration: underline; cursor: pointer; font: inherit; font-size: .9rem; padding: 0; }
+  .film { display: grid; grid-template-columns: auto 1fr auto; gap: 12px; align-items: start; background: #fff; border: 1px solid var(--bord); border-radius: 10px; padding: 14px; margin-bottom: 10px; }
+  .film.choisi { border-color: var(--bleu); background: #f8faff; }
+  .film input { width: 20px; height: 20px; margin-top: 3px; accent-color: var(--bleu); cursor: pointer; }
+  .code { display: inline-block; min-width: 2.6em; text-align: center; background: var(--bleu-clair); color: var(--bleu); font-weight: 700; border-radius: 6px; padding: 1px 6px; margin-right: 6px; font-size: .9rem; }
+  .titre { font-weight: 650; font-size: 1.05rem; }
+  .resume { color: #374151; font-size: .93rem; margin: 4px 0 0; }
+  .infos { color: var(--gris); font-size: .85rem; margin-top: 4px; }
+  .actions { display: flex; flex-direction: column; gap: 6px; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 0; border-radius: 8px; padding: 8px 14px; font: inherit; font-size: .93rem; cursor: pointer; text-decoration: none; white-space: nowrap; }
+  .btn-voir { background: var(--bleu); color: #fff; }
+  .btn-dl { background: #fff; color: var(--bleu); border: 1px solid var(--bleu); }
+  .btn:hover { filter: brightness(1.1); }
+  .barre { position: fixed; left: 0; right: 0; bottom: 0; background: #fff; border-top: 1px solid var(--bord); box-shadow: 0 -4px 14px rgba(0,0,0,.08); padding: 12px 16px; display: none; }
+  .barre.visible { display: block; }
+  .barre .cadre { max-width: 1000px; margin: 0 auto; display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+  .barre .btn-voir { background: var(--vert); }
+  .lecteur { position: fixed; inset: 0; background: rgba(0,0,0,.85); display: none; align-items: center; justify-content: center; z-index: 10; padding: 16px; }
+  .lecteur.visible { display: flex; }
+  .lecteur .boite { width: min(1200px, 100%); }
+  .lecteur .haut { display: flex; justify-content: space-between; align-items: center; color: #fff; margin-bottom: 8px; gap: 12px; }
+  .lecteur video { width: 100%; max-height: 80vh; background: #000; border-radius: 6px; }
+  .lecteur .fermer { background: #fff; color: #111; }
+  .lecteur .note { color: #d1d5db; font-size: .85rem; margin-top: 6px; }
+  .lecteur .note a { color: #fff; }
+  footer { color: var(--gris); font-size: .85rem; margin-top: 36px; }
+  @media (max-width: 640px) {
+    .film { grid-template-columns: auto 1fr; }
+    .actions { grid-column: 1 / -1; flex-direction: row; }
+    .actions .btn { flex: 1; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="cadre">
+    <h1>🎬 Films de formation — Application SSF</h1>
+    <p>Gestion des secours en spéléologie : regardez les films en ligne ou téléchargez ceux de votre choix.</p>
+  </div>
+</header>
+<main>
+  <div class="reglages">
+    <div>
+      <div style="font-size:.85rem;color:var(--gris);margin-bottom:4px">Version des films</div>
+      <div class="bascule" role="group" aria-label="Version des films">
+        <button type="button" data-version="voix" aria-pressed="true">🔊 Avec voix</button>
+        <button type="button" data-version="sansVoix" aria-pressed="false">🔇 Sans voix</button>
+      </div>
+    </div>
+    <div class="aide">« Avec voix » : une voix lit les explications. « Sans voix » : les explications sont écrites à l'écran, pour regarder sans le son ou commenter soi-même en formation.<br>Cochez des films pour les télécharger ensemble.</div>
+  </div>
+  <div id="series"><p>Chargement de la liste des films…</p></div>
+  <footer id="pied"></footer>
+</main>
+
+<div class="barre" id="barre">
+  <div class="cadre">
+    <strong id="resume-choix"></strong>
+    <button type="button" class="btn btn-voir" id="tout-telecharger">⬇ Télécharger la sélection</button>
+    <button type="button" class="lien" id="vider">Tout décocher</button>
+    <span class="aide" id="aide-dl" style="flex-basis:100%">Si le navigateur demande l'autorisation de « télécharger plusieurs fichiers », acceptez-la.</span>
+  </div>
+</div>
+
+<div class="lecteur" id="lecteur" role="dialog" aria-modal="true" aria-label="Lecture du film">
+  <div class="boite">
+    <div class="haut"><strong id="lecteur-titre"></strong><button type="button" class="btn fermer" id="fermer">✕ Fermer</button></div>
+    <video id="video" controls preload="metadata" playsinline></video>
+    <div class="note">Si le film ne démarre pas, <a id="lecteur-dl" href="#">téléchargez-le</a> puis ouvrez le fichier.</div>
+  </div>
+</div>
+
+<script>
+const DEPOT = 'https://github.com/piga25-blip/ssf-films/releases/download/films/';
+const NOMS_SERIES = { logiciel: 'Le logiciel', reseau: 'Le mode réseau', scenario: 'Scénario de formation' };
+let donnees = null, version = localStorage.getItem('ssf_films_version') || 'voix';
+const choisis = new Set();
+
+const mo = o => (o / 1048576).toFixed(0) + ' Mo';
+const minutes = s => { const m = Math.floor(s / 60), r = s % 60; return m + ' min ' + String(r).padStart(2, '0'); };
+const echapper = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const tousLesFilms = () => donnees.series.flatMap(s => s.films);
+const fichier = f => f[version] || f.voix || f.sansVoix;
+
+function afficher() {
+  document.querySelectorAll('[data-version]').forEach(b => b.setAttribute('aria-pressed', b.dataset.version === version));
+  const zone = document.getElementById('series');
+  zone.innerHTML = donnees.series.map(s => {
+    const total = s.films.reduce((t, f) => t + (fichier(f) ? fichier(f).duree : 0), 0);
+    return `<section>
+      <div class="serie-entete"><h2>${echapper(NOMS_SERIES[s.id] || s.titre)}</h2>
+        <small>${s.films.length} films · ${Math.round(total / 60)} min · <button type="button" class="lien" data-serie="${s.id}">tout cocher</button></small></div>
+      ${s.films.map(f => {
+        const v = fichier(f);
+        return `<article class="film${choisis.has(f.code) ? ' choisi' : ''}">
+          <input type="checkbox" data-code="${f.code}" ${choisis.has(f.code) ? 'checked' : ''} aria-label="Choisir ${echapper(f.titre)}">
+          <div><div class="titre"><span class="code">${f.code}</span>${echapper(f.titre)}</div>
+            <p class="resume">${echapper(f.resume)}</p>
+            <div class="infos">${v ? minutes(v.duree) + ' · ' + mo(v.taille) : ''}${!f[version] ? ' · seulement « ' + (f.voix ? 'avec' : 'sans') + ' voix »' : ''}</div></div>
+          <div class="actions">
+            <button type="button" class="btn btn-voir" data-voir="${f.code}">▶ Regarder</button>
+            <a class="btn btn-dl" href="${DEPOT + v.fichier}" download>⬇ Télécharger</a>
+          </div></article>`;
+      }).join('')}
+    </section>`;
+  }).join('');
+  majBarre();
+}
+
+function majBarre() {
+  const films = tousLesFilms().filter(f => choisis.has(f.code));
+  const taille = films.reduce((t, f) => t + fichier(f).taille, 0);
+  document.getElementById('barre').classList.toggle('visible', films.length > 0);
+  document.getElementById('resume-choix').textContent = `${films.length} film${films.length > 1 ? 's' : ''} choisi${films.length > 1 ? 's' : ''} (${mo(taille)})`;
+}
+
+function voir(code) {
+  const f = tousLesFilms().find(x => x.code === code), v = fichier(f);
+  document.getElementById('lecteur-titre').textContent = `${f.code} — ${f.titre}`;
+  document.getElementById('lecteur-dl').href = DEPOT + v.fichier;
+  const video = document.getElementById('video');
+  video.src = DEPOT + v.fichier;
+  document.getElementById('lecteur').classList.add('visible');
+  video.play().catch(() => {});
+}
+function fermer() {
+  const video = document.getElementById('video');
+  video.pause(); video.removeAttribute('src'); video.load();
+  document.getElementById('lecteur').classList.remove('visible');
+}
+
+async function toutTelecharger() {
+  const films = tousLesFilms().filter(f => choisis.has(f.code));
+  for (const f of films) {
+    const a = document.createElement('a');
+    a.href = DEPOT + fichier(f).fichier; a.download = ''; a.style.display = 'none';
+    document.body.appendChild(a); a.click(); a.remove();
+    await new Promise(r => setTimeout(r, 1500));
+  }
+}
+
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-version],[data-voir],[data-serie]');
+  if (!b) return;
+  if (b.dataset.version) { version = b.dataset.version; localStorage.setItem('ssf_films_version', version); afficher(); }
+  else if (b.dataset.voir) voir(b.dataset.voir);
+  else if (b.dataset.serie) {
+    const films = donnees.series.find(s => s.id === b.dataset.serie).films;
+    const tous = films.every(f => choisis.has(f.code));
+    films.forEach(f => tous ? choisis.delete(f.code) : choisis.add(f.code));
+    afficher();
+  }
+});
+document.addEventListener('change', e => {
+  const c = e.target.closest('[data-code]');
+  if (!c) return;
+  c.checked ? choisis.add(c.dataset.code) : choisis.delete(c.dataset.code);
+  c.closest('.film').classList.toggle('choisi', c.checked);
+  majBarre();
+});
+document.getElementById('fermer').onclick = fermer;
+document.getElementById('lecteur').addEventListener('click', e => { if (e.target.id === 'lecteur') fermer(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') fermer(); });
+document.getElementById('tout-telecharger').onclick = toutTelecharger;
+document.getElementById('vider').onclick = () => { choisis.clear(); afficher(); };
+
+fetch('films.json', { cache: 'no-cache' }).then(r => r.json()).then(d => {
+  donnees = d;
+  const total = tousLesFilms().length;
+  const [a, m, j] = d.miseAJour.split('-');
+  document.getElementById('pied').innerHTML = `${total} films · mise à jour le ${j}/${m}/${a}.<br>Les sauveteurs des films sont fictifs. Topographie du gouffre du Soit (Montmahoux, Doubs) : Club Spéléo La Roche Saint-Hippolyte, 2013.`;
+  afficher();
+}).catch(() => { document.getElementById('series').innerHTML = '<p>La liste des films n\'a pas pu être chargée. Rechargez la page.</p>'; });
+</script>
+</body>
+</html>
