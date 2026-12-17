@@ -14,3 +14,5 @@ Les vidéos sont dans la release `films` de ce dépôt ; la page `index.html` le
 4. Commiter et pousser `films.json` : la page se met à jour d'elle-même.
 
 Les sauveteurs des films sont fictifs. Topo du gouffre du Soit : Club Spéléo La Roche Saint-Hippolyte (2013).
+Plan de la mine de Fontvieille (film 10) : « Mines supérieures de Combe Lambert », Citou (Aude), M. Guérard,
+M. Noël, C. Bès, © S.C.M. 2009, licence CC BY-SA (Grottocenter n° 20299).

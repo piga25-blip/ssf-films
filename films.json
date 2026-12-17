@@ -1,5 +1,5 @@
 {
-  "miseAJour": "2026-12-09",
+  "miseAJour": "2026-12-18",
   "series": [
     {
       "id": "logiciel",
@@ -138,6 +138,21 @@
             "fichier": "09-Suivre-les-equipes-sur-la-topo-sans-voix.mp4",
             "taille": 22713420,
             "duree": 588
+          }
+        },
+        {
+          "code": "10",
+          "titre": "Rechercher dans une cavité labyrinthique",
+          "resume": "Méthode SSF 034 et tableau SSF 035 : cocher la case dans les infos du secours, donner sa mission à l'équipe au départ du PC, noter son résultat au retour ou dès l'appel, suivre les aides au PC, faire vérifier une zone par d'autres sauveteurs, tracer les zones fouillées sur la topo, et partager la recherche avec les partenaires et la Cron.",
+          "voix": {
+            "fichier": "10-Rechercher-dans-une-cavite-labyrinthique-voix.mp4",
+            "taille": 49015919,
+            "duree": 917
+          },
+          "sansVoix": {
+            "fichier": "10-Rechercher-dans-une-cavite-labyrinthique-sans-voix.mp4",
+            "taille": 43998173,
+            "duree": 913
           }
         }
       ]

@@ -192,7 +192,7 @@ fetch('films.json', { cache: 'no-cache' }).then(r => r.json()).then(d => {
   donnees = d;
   const total = tousLesFilms().length;
   const [a, m, j] = d.miseAJour.split('-');
-  document.getElementById('pied').innerHTML = `${total} films · mise à jour le ${j}/${m}/${a}.<br>Les sauveteurs des films sont fictifs. Topographie du gouffre du Soit (Montmahoux, Doubs) : Club Spéléo La Roche Saint-Hippolyte, 2013.`;
+  document.getElementById('pied').innerHTML = `${total} films · mise à jour le ${j}/${m}/${a}.<br>Les sauveteurs des films sont fictifs. Topographie du gouffre du Soit (Montmahoux, Doubs) : Club Spéléo La Roche Saint-Hippolyte, 2013. Plan des mines supérieures de Combe Lambert (Citou, Aude) : M. Guérard, M. Noël, C. Bès, © S.C.M. 2009, licence <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr">CC BY-SA</a>.`;
   afficher();
 }).catch(() => { document.getElementById('series').innerHTML = '<p>La liste des films n\'a pas pu être chargée. Rechargez la page.</p>'; });
 </script>
