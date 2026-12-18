@@ -48,6 +48,9 @@
   .lecteur .note { color: #d1d5db; font-size: .85rem; margin-top: 6px; }
   .lecteur .note a { color: #fff; }
   footer { color: var(--gris); font-size: .85rem; margin-top: 36px; }
+  .kits { background: #fff; border: 1px solid var(--bord); border-radius: 10px; padding: 14px 16px; margin-bottom: 22px; }
+  .kits h2 { margin: 0 0 4px; }
+  .kits .boutons { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
   @media (max-width: 640px) {
     .film { grid-template-columns: auto 1fr; }
     .actions { grid-column: 1 / -1; flex-direction: row; }
@@ -73,6 +76,14 @@
     </div>
     <div class="aide">« Avec voix » : une voix lit les explications. « Sans voix » : les explications sont écrites à l'écran, pour regarder sans le son ou commenter soi-même en formation.<br>Cochez des films pour les télécharger ensemble.</div>
   </div>
+  <section class="kits" aria-labelledby="titre-kits">
+    <h2 id="titre-kits">🧰 Kits d'essai et de formation</h2>
+    <p class="resume">Un fichier .zip à décompresser : l'installateur de la version 14.3.0, une fiche d'essai à imprimer, la notice, le scénario de formation général des gestionnaires et le scénario de recherche en cavité labyrinthique (plan, liste des sauveteurs, plan du formateur et film n° 10).</p>
+    <div class="boutons">
+      <a class="btn btn-dl" href="https://github.com/piga25-blip/ssf-app/releases/download/kits/Kit-essai-terrain-14.zip">⬇ Kit Windows (137 Mo)</a>
+      <a class="btn btn-dl" href="https://github.com/piga25-blip/ssf-app/releases/download/kits/Kit-essai-Mac-14.zip">⬇ Kit Mac (259 Mo)</a>
+    </div>
+  </section>
   <div id="series"><p>Chargement de la liste des films…</p></div>
   <footer id="pied"></footer>
 </main>
