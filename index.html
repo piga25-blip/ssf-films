@@ -56,6 +56,8 @@
     .actions { grid-column: 1 / -1; flex-direction: row; }
     .actions .btn { flex: 1; }
   }
+  .btn-yt { background:#fff; color:#c4302b; border:1px solid #c4302b; }
+  .btn-yt:hover { background:#fdecea; }
 </style>
 </head>
 <body>
@@ -84,6 +86,7 @@
       <a class="btn btn-dl" href="https://github.com/piga25-blip/ssf-app/releases/download/kits/Kit-essai-Mac-14.zip">⬇ Kit Mac (216 Mo)</a>
     </div>
   </section>
+  <p class="resume" style="margin:0 0 18px">▶ Les films avec voix sont aussi sur YouTube, dans la playlist <a href="https://www.youtube.com/playlist?list=PLDh0eSLxAPZM" target="_blank" rel="noopener">Application SSF Unifiée : films de formation</a> (bouton « YouTube » de chaque film).</p>
   <div id="series"><p>Chargement de la liste des films…</p></div>
   <footer id="pied"></footer>
 </main>
@@ -107,6 +110,8 @@
 
 <script>
 const DEPOT = 'https://github.com/piga25-blip/ssf-films/releases/download/films/';
+// Vidéos YouTube (version avec voix, non répertoriées), playlist PLDh0eSLxAPZM
+const YOUTUBE = {"01": "KbeZf_MI7eY", "02": "BEMwVKKSsVA", "03": "fGt7IopPICM", "04": "vlbwSHbSv_c", "05": "1s6REDyRwuQ", "06": "mMn9Tr8d2g8", "07": "L5XofFptBqg", "08": "jyn9mri9ZtM", "09": "hgSW_z8PBhw", "10": "xyM6a8jwNJk", "R01": "ymLOkJEhvy0", "R02": "k_N-8Mw2jRY", "R03": "CC8dMkantxc", "R04": "klsXCHjjqgU", "R05": "PC7ex4kMHWM", "S00": "tzEtmx2A0iQ", "S01": "2OX_gJJgQY8", "S02": "5IWkQPijvM4", "S03": "06jB-UErqC8", "S04": "eTOrgCeS2xk", "S05": "I-qtVMCXLws", "S06": "gc6gA7Z2NuA", "S07": "5opkRlXO5R8", "S08": "nn9uAvKaZ6o"};
 const NOMS_SERIES = { logiciel: 'Le logiciel', reseau: 'Le mode réseau', scenario: 'Scénario de formation' };
 let donnees = null, version = localStorage.getItem('ssf_films_version') || 'voix';
 const choisis = new Set();
@@ -135,6 +140,7 @@ function afficher() {
           <div class="actions">
             <button type="button" class="btn btn-voir" data-voir="${f.code}">▶ Regarder</button>
             <a class="btn btn-dl" href="${DEPOT + v.fichier}" download>⬇ Télécharger</a>
+            ${YOUTUBE[f.code] ? `<a class="btn btn-yt" href="https://youtu.be/${YOUTUBE[f.code]}" target="_blank" rel="noopener" title="Version avec voix, sur YouTube">YouTube</a>` : ''}
           </div></article>`;
       }).join('')}
     </section>`;
